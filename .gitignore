@@ -1,0 +1,16 @@
+# Build output & user runtime artifacts
+AndroidFastBridge.exe
+AndroidFastBridge.config.json
+*.afb_part
+.afb_manifest.json
+.afb_manifest.json.tmp
+selftest_report.txt
+*.log
+*.tmp
+
+# IDE / Compiler folders
+bin/
+obj/
+.vs/
+*.user
+*.suo
